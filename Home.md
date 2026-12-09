@@ -1,0 +1,140 @@
+# ASCER Karaoke user guide
+
+ASCER Karaoke 0.1.1 helps you take requests, find a track and hand a playable MP4 to your DJ software. Start with setup, then do a practice request before your first show. The screenshots show a demo DJ and library on macOS. The same workspace tabs and steps apply on Windows.
+
+[Download ASCER Karaoke 0.1.1](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/tag/v0.1.1)
+
+| Guide | Video walkthrough |
+| --- | --- |
+| [Install and connect libraries](#install-and-connect-libraries) | [Set up the app and library](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.1/ASCER-Karaoke-Setup-and-Libraries.mp4) |
+| [Run a show](#run-a-show) | [Take a request and prepare an MP4](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.1/ASCER-Karaoke-Requests-and-Prepare.mp4) |
+| [Create, share and reuse karaoke](#create-share-and-reuse-karaoke) | [Automatic sharing and DJ branding](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.1/ASCER-Karaoke-Sharing-and-Branding.mp4) |
+| [Troubleshooting](#troubleshooting) | [Check your first upload](#check-your-first-upload) |
+
+## Install and connect libraries
+
+1. **macOS**. Choose Intel or Apple Silicon on the release page. If you are unsure, look at **Apple menu → About This Mac**. Unzip the download and move **ASCER Karaoke** to **Applications**. End any active show and quit an earlier copy before opening this one.
+2. **Windows x64**. Run the Windows Setup executable and open **ASCER Karaoke** from Start. The Windows preview installer is unsigned. The [release page](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/tag/v0.1.1) includes SHA-256 checksums for every installer.
+3. On first launch with internet access, ASCER sets up the request page and shared catalogue access automatically. In **Requests**, look for **Request page ready**. To check access later, use **Settings → Shared karaoke library → Test connection**.
+4. In **Settings → Karaoke folders**, choose the **Output folder** for new karaoke and branded copies of shared masters. Use **Add library folder** for other folders, mounted drives or shares. Select **Scan all folders**. Keep both files of a CDG and MP3 pair together with the same base filename.
+
+![Karaoke folders and DJ library settings with the output and scan controls](https://raw.githubusercontent.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/main/guide/images/quick-start-library-settings.webp)
+
+### Connect a DJ music library
+
+Under **DJ music library**, pick your DJ software. Select **Use detected location** or **Choose file**, then select **Connect**. A readable library helps ASCER find the original audio you already own. Keep the drives containing that audio mounted.
+
+| DJ software | Library ASCER reads |
+| --- | --- |
+| Rekordbox 6 and 7 | The live `master.db`, or a Rekordbox XML export |
+| Serato DJ | `master.sqlite`, the legacy `database V2`, or a compatible M3U/M3U8 export |
+| Engine DJ | `Engine Library/Database2/m.db` on the computer or mounted drive |
+| Algoriddim djay Pro | `MediaLibrary.db` in the djay media library |
+
+Save a newly added track in your DJ app before searching for it in ASCER. Streaming entries need a local audio file for conversion.
+
+#### Live Rekordbox connector
+
+For live `master.db` access, install the connector in the following location once. With XML, continue straight to **Choose file** and select your export. The connector reads the live collection. [pyrekordbox documentation](https://pyrekordbox.readthedocs.io/en/stable/quickstart.html)
+
+**macOS** using Terminal with Python 3 installed
+
+```sh
+connector="$HOME/Library/Application Support/Ascer/Karaoke/rekordbox-connector"
+python3 -m venv "$connector"
+"$connector/bin/python" -m pip install 'pyrekordbox==0.4.4'
+```
+
+**Windows** using PowerShell with Python 3.11 and the Python launcher installed
+
+```powershell
+$connector = Join-Path $env:LOCALAPPDATA 'Ascer\Karaoke\rekordbox-connector'
+py -3.11 -m venv $connector
+& (Join-Path $connector 'Scripts\python.exe') -m pip install 'pyrekordbox==0.5.0'
+```
+
+Return to **Settings**, choose **Rekordbox**, then **Use detected location → Connect**. If you moved the collection, use **Choose file** and select your live `master.db`. For a connector installed elsewhere, set `ASCER_REKORDBOX_PYTHON` to the full path to its Python executable.
+
+## Run a show
+
+### Set up the QR screen
+
+1. Open **Request screen**. Set your **DJ name**, audience heading and any social links. Select **Save settings**.
+2. Choose **Open display window** for a live audience display, or **Save JPEG…** to use the 1920 × 1080 poster in your DJ software. **Open request window** previews the phone form.
+3. Go to **Requests** and click **Start new show**. The same installation QR code can be used at later shows. Use **End show** to close submissions.
+
+![Request screen with DJ settings beside the example QR poster](https://raw.githubusercontent.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/main/guide/images/quick-start-request-screen.webp)
+
+### Try a request
+
+Scan your QR code on a phone. Enter **Your name**, **Song title** and **Artist**, then submit. The mobile number is optional. The confirmation says **You’re in the queue**. Use **Add singer** in ASCER to enter a request in person.
+
+<img src="https://raw.githubusercontent.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/main/guide/images/quick-start-singer-form.webp" width="300" alt="Example phone request form with name, song and artist fields">
+
+### Prepare the version and hand it to your player
+
+Select the singer. **Available versions** fills with matching local karaoke, online versions, and original audio from the connected DJ library. For a manual search, enter the title and artist and choose **Find versions**.
+
+| Version | Action |
+| --- | --- |
+| Ready local MP4 | **Drag MP4** into a video-capable DJ deck or your collection. |
+| Shared or archived karaoke, ZIP, or CDG and MP3 | Choose **Prepare**, then **Drag MP4**. |
+| Original audio | Choose **Convert**. This uses an eligible shared master if available, or requires the compatible creator engine for a new render. |
+
+![A selected singer and the matching versions in the queue](https://raw.githubusercontent.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/main/guide/images/quick-start-available-versions.webp)
+
+Watch the row until **Drag MP4** appears. Then drag the track to Rekordbox or another compatible video player, and check the deck has loaded it. You can also paste a permitted source URL below the versions table and choose **Download**.
+
+![Prepared karaoke version with the Drag MP4 action available](https://raw.githubusercontent.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/main/guide/images/quick-start-prepared-mp4.webp)
+
+After a performance, select **Complete**. On macOS, the **Messages** action for a ready singer with a mobile number opens Messages and copies the ready-to-sing text for you to paste and send. Choose **End show** at the end of the night.
+
+## Create, share and reuse karaoke
+
+### Choose your DJ credit
+
+Open **Request screen**, enter your **DJ name**, tick **Show DJ name on newly created videos**, and select **Save settings**. The credit appears in the lower-right corner on new exports and branded copies of shared ASCER masters.
+
+### Make a new track
+
+Open **Create** and drop in a local audio file or select **Choose audio file**. Choose **Lead vocals removed** for an instrumental karaoke export. Pick the resolution and select **Create karaoke locally**. You can also select **Convert** on an original-audio row in **Requests**.
+
+A compatible creator engine is installed separately for local stem separation and lyrics. If your installation uses a custom engine location, set `ASCER_KARAOKE_ENGINE_ROOT` to that folder before opening ASCER. Preparing a shared MP4 or using an existing local karaoke file works independently of that engine.
+
+![Create workspace with an example audio track and the conversion controls](https://raw.githubusercontent.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/main/guide/images/quick-start-create-karaoke.webp)
+
+### What gets shared
+
+- **Your local MP4** goes to the **Output folder** and uses your chosen DJ credit.
+- **The shared master** carries ASCER Studio branding. ASCER keeps it in app data, submits it automatically when online, and removes that temporary file after the catalogue confirms the upload. A queued upload retries after the connection returns.
+- **An existing shared master** is downloaded temporarily. ASCER adds your DJ credit and saves one MP4 to your output folder. It reuses the existing audio and lyric timing.
+
+| Shared master | DJ’s local video |
+| --- | --- |
+| ![Demo karaoke frame with ASCER Studio branding](https://raw.githubusercontent.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/main/guide/images/neutral-demo.webp) | ![Same demo karaoke frame with DJ Morgan credited at lower right](https://raw.githubusercontent.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/main/guide/images/dj-branded-demo.webp) |
+
+### Check your first upload
+
+1. With **Show DJ name on newly created videos** enabled, create an instrumental version of a song that has no shared master yet. Check the MP4 in your selected output folder.
+2. Look in **Settings → Shared karaoke library** for the pending count. The app syncs automatically. **Sync pending uploads** is available to retry from Settings.
+3. Search for the same title and artist in **Requests**. Hover over the **Online** labels to check the source. Select **Prepare** on the row whose tooltip says **Karaoke • Ascer Cloud**, or repeat the search from another ASCER installation. Open the prepared MP4 and check that the DJ name shown is the one saved on the installation that prepared it.
+
+![Shared karaoke library Settings panel showing connection, upload status and sync controls](https://raw.githubusercontent.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/main/guide/images/shared-library.webp)
+
+## Browse the library and use the other tools
+
+- **Library**. Search by title and artist with **Find existing** when you are preparing tracks without a singer request. **Scan library** refreshes the indexed karaoke folders. Select a version and prepare it for your video player.
+- **Bulk creation**. In **Create**, expand **Bulk creation**. Use **Add audio files** or **Add folder**, then **Start bulk creation**. ASCER processes one track at a time and reuses matching finished karaoke where available. **Stop after current work** stops the queue.
+- **MP3 Downloader**. Paste a permitted audio source URL, choose a destination, and click **Download and convert to MP3**. This saves audio separately from the karaoke library. Use the download box in **Requests** when you want a karaoke video for a singer.
+
+## Troubleshooting
+
+| Symptom | What to check |
+| --- | --- |
+| The QR form says requests are closed | In **Requests**, click **Start new show**. Use **Open request window** before putting the QR poster on a screen. |
+| An existing local version is missing | Mount the source drive, add its folder in **Settings**, and select **Scan all folders**. Keep a CDG and its matching MP3 together. |
+| ASCER finds the DJ database but an original track is missing | Check the track points to a readable local file. For Rekordbox, confirm the connector or use an XML export. |
+| The result still says Prepare | Finish **Prepare** before dragging. Then use the **Drag MP4** row in a video-capable player. |
+| Create cannot start | Check that a compatible creator engine is installed and that the original input is a readable local audio file. |
+| Upload remains pending | Check the connection under **Shared karaoke library**. ASCER retries pending files when online. The service accepts eligible instrumental ASCER MP4 exports up to 90 MB and 15 minutes. |
+| The DJ credit is missing | Save your name and enable the checkbox under **Request screen**. Prepare a shared ASCER master or create a new video to apply the credit. Existing local videos play with their original visuals. |
