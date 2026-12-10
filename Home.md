@@ -2,7 +2,20 @@
 
 ASCER Karaoke 0.1.1 helps you take requests, find a track and hand a playable MP4 to your DJ software. Start with setup, then do a practice request before your first show. The screenshots show a demo DJ and library on macOS. The same workspace tabs and steps apply on Windows.
 
-[Download ASCER Karaoke 0.1.1](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/tag/v0.1.1)
+## Latest public installers · 0.1.1 Preview
+
+[Apple Silicon Mac](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.1/ASCER-Karaoke-0.1.1-Apple-Silicon-Mac.zip) · [Intel Mac](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.1/ASCER-Karaoke-0.1.1-Intel-Mac.zip) · [Windows x64](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.1/ASCER-Karaoke-0.1.1-Windows-x64-Setup.exe)
+
+[Release notes and video walkthroughs](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/tag/v0.1.1) · [SHA-256 checksums](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.1/SHA256SUMS.txt)
+
+## 0.1.2 development preview
+
+- When a singer chooses **Keep the original vocals**, use **Convert** on the original recording or select **Choose original audio**. The new MP4 keeps the original lead and backing vocals and adds highlighted lyrics.
+- Instrumental requests can use versions already in the local library or online archive. A DJ can also convert the original recording into an instrumental.
+- The ASCER microphone mark appears in the Mac app icon and desktop header. New videos can display the DJ credit while the singer’s name stays in the queue.
+- Local creation uses installed creator resources. Online creation uses ASCER’s hosted service when available.
+
+The screenshots and walkthroughs below cover **0.1.1**. Check the releases page for new public installers. [All releases](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases)
 
 | Guide | Video walkthrough |
 | --- | --- |
