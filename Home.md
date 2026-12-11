@@ -4,18 +4,16 @@ ASCER Karaoke helps you take requests, find a track and hand a playable MP4 to y
 
 ## Latest public installers
 
-[Apple Silicon Mac · 0.1.2](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.2/ASCER-Karaoke-0.1.2-Apple-Silicon-Mac.zip) · [Intel Mac · 0.1.2](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.2/ASCER-Karaoke-0.1.2-Intel-Mac.zip) · [Windows x64 · 0.1.3](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.3/ASCER-Karaoke-0.1.3-Windows-x64-Setup.exe)
+Open the latest preview and choose **Windows x64**, **Apple Silicon Mac**, or **Intel Mac** under **Assets**. Each release includes its notes and SHA-256 checksums. [Latest downloads](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases)
 
-[0.1.2 release notes](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/tag/v0.1.2) · [SHA-256 checksums](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.2/SHA256SUMS.txt)
-
-## What’s new in 0.1.2
+## Vocal options and creator setup
 
 - When a singer chooses **Keep the original vocals**, use **Convert** on the original recording or select **Choose original audio**. The new MP4 keeps the original lead and backing vocals and adds highlighted lyrics.
 - Instrumental requests can use versions already in the local library or online archive. A DJ can also convert the original recording into an instrumental.
 - The ASCER microphone mark appears in the Mac app icon and desktop header. New videos can display the DJ credit while the singer’s name stays in the queue.
 - For new local renders, choose **Local processing** under **Settings → Creator processing**. Then open **Create** and select **Download creator**. Allow about 15 GB free for download and extraction. Models are about 5.3 GiB, plus a platform runtime. You can choose a model folder and resume a paused download.
 
-The screenshots and walkthroughs below cover **0.1.1**. The current installers are 0.1.3 for Windows and 0.1.2 for Mac. [All releases](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases)
+The screenshots and walkthroughs below were recorded with **0.1.1**.
 
 | Guide | Video walkthrough |
 | --- | --- |
@@ -27,7 +25,7 @@ The screenshots and walkthroughs below cover **0.1.1**. The current installers a
 ## Install and connect libraries
 
 1. **macOS**. Choose Intel or Apple Silicon on the release page. If you are unsure, look at **Apple menu → About This Mac**. Unzip the download and move **ASCER Karaoke** to **Applications**. End any active show and quit an earlier copy before opening this one.
-2. **Windows x64**. Run the Windows Setup executable and open **ASCER Karaoke** from Start. The Windows preview installer is unsigned. The [Windows 0.1.3 release](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/tag/v0.1.3) includes the installer checksum.
+2. **Windows x64**. Run the Windows Setup executable and open **ASCER Karaoke** from Start. The Windows preview installer is unsigned. The installer checksum is listed with the download. [Latest downloads](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases)
 3. On first launch with internet access, ASCER sets up the request page and shared catalogue access automatically. In **Requests**, look for **Request page ready**. To check access later, use **Settings → Shared karaoke library → Test connection**.
 4. In **Settings → Karaoke folders**, choose the **Output folder** for new karaoke and branded copies of shared masters. Use **Add library folder** for other folders, mounted drives or shares. Select **Scan all folders**. Keep both files of a CDG and MP3 pair together with the same base filename.
 
