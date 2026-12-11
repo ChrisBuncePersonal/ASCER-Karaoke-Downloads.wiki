@@ -2,9 +2,9 @@
 
 ASCER Karaoke helps you take requests, find a track and hand a playable MP4 to your DJ software. Start with setup, then do a practice request before your first show. The screenshots show a demo DJ and library on macOS. The same workspace tabs and steps apply on Windows.
 
-## Latest public installers · 0.1.2 Preview
+## Latest public installers
 
-[Apple Silicon Mac](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.2/ASCER-Karaoke-0.1.2-Apple-Silicon-Mac.zip) · [Intel Mac](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.2/ASCER-Karaoke-0.1.2-Intel-Mac.zip) · [Windows x64](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.2/ASCER-Karaoke-0.1.2-Windows-x64-Setup.exe)
+[Apple Silicon Mac · 0.1.2](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.2/ASCER-Karaoke-0.1.2-Apple-Silicon-Mac.zip) · [Intel Mac · 0.1.2](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.2/ASCER-Karaoke-0.1.2-Intel-Mac.zip) · [Windows x64 · 0.1.3](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.3/ASCER-Karaoke-0.1.3-Windows-x64-Setup.exe)
 
 [0.1.2 release notes](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/tag/v0.1.2) · [SHA-256 checksums](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.2/SHA256SUMS.txt)
 
@@ -15,7 +15,7 @@ ASCER Karaoke helps you take requests, find a track and hand a playable MP4 to y
 - The ASCER microphone mark appears in the Mac app icon and desktop header. New videos can display the DJ credit while the singer’s name stays in the queue.
 - For new local renders, choose **Local processing** under **Settings → Creator processing**. Then open **Create** and select **Download creator**. Allow about 15 GB free for download and extraction. Models are about 5.3 GiB, plus a platform runtime. You can choose a model folder and resume a paused download.
 
-The screenshots and walkthroughs below cover **0.1.1**. The installers above are version 0.1.2. [All releases](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases)
+The screenshots and walkthroughs below cover **0.1.1**. The current installers are 0.1.3 for Windows and 0.1.2 for Mac. [All releases](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases)
 
 | Guide | Video walkthrough |
 | --- | --- |
@@ -27,7 +27,7 @@ The screenshots and walkthroughs below cover **0.1.1**. The installers above are
 ## Install and connect libraries
 
 1. **macOS**. Choose Intel or Apple Silicon on the release page. If you are unsure, look at **Apple menu → About This Mac**. Unzip the download and move **ASCER Karaoke** to **Applications**. End any active show and quit an earlier copy before opening this one.
-2. **Windows x64**. Run the Windows Setup executable and open **ASCER Karaoke** from Start. The Windows preview installer is unsigned. The [release page](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/tag/v0.1.2) includes SHA-256 checksums for every installer.
+2. **Windows x64**. Run the Windows Setup executable and open **ASCER Karaoke** from Start. The Windows preview installer is unsigned. The [Windows 0.1.3 release](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/tag/v0.1.3) includes the installer checksum.
 3. On first launch with internet access, ASCER sets up the request page and shared catalogue access automatically. In **Requests**, look for **Request page ready**. To check access later, use **Settings → Shared karaoke library → Test connection**.
 4. In **Settings → Karaoke folders**, choose the **Output folder** for new karaoke and branded copies of shared masters. Use **Add library folder** for other folders, mounted drives or shares. Select **Scan all folders**. Keep both files of a CDG and MP3 pair together with the same base filename.
 
@@ -109,6 +109,8 @@ After a performance, select **Complete**. On macOS, the **Messages** action for 
 Open **Request screen**, enter your **DJ name**, tick **Show DJ name on newly created videos**, and select **Save settings**. The credit appears in the lower-right corner on new exports and branded copies of shared ASCER masters.
 
 ### Make a new track
+
+For online creation, choose **Settings → Creator processing → Online processing**. Then open **Create**, choose the original audio file and select **Create karaoke online** on Windows 0.1.3. The server processes the audio and the app saves the MP4 in your karaoke library. In 0.1.2 the button says **Create karaoke locally** and follows the selected processing mode.
 
 Open **Create** and drop in a local audio file or select **Choose audio file**. Choose **Lead vocals removed** for an instrumental karaoke export. Pick the resolution and select **Create karaoke locally**. You can also select **Convert** on an original-audio row in **Requests**.
 
