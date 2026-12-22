@@ -2,9 +2,15 @@
 
 ASCER Karaoke helps you take requests, find a track and hand a playable MP4 to your DJ software. Start with setup, then do a practice request before your first show. The screenshots show a demo DJ and library on macOS. The same workspace tabs and steps apply on Windows.
 
-## Latest public installers
+## Download ASCER Karaoke 0.1.5 Preview
 
-Open the latest preview and choose **Windows x64**, **Apple Silicon Mac**, or **Intel Mac** under **Assets**. Each release includes its notes and SHA-256 checksums. [Latest downloads](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases)
+- [Windows x64](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.5/ASCER-Karaoke-0.1.5-Windows-x64-Setup.exe)
+- [Mac with Apple Silicon](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.5/ASCER-Karaoke-0.1.5-Apple-Silicon-Mac.zip)
+- [Mac with Intel](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.5/ASCER-Karaoke-0.1.5-Intel-Mac.zip)
+
+[Release notes and SHA-256 checksums](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/tag/v0.1.5) · [All releases](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases)
+
+[Continue to installation and library setup](#install-and-connect-libraries).
 
 ## Vocal options and creator setup
 
@@ -24,8 +30,8 @@ The screenshots and walkthroughs below were recorded with **0.1.1**.
 
 ## Install and connect libraries
 
-1. **macOS**. Choose Intel or Apple Silicon on the release page. If you are unsure, look at **Apple menu → About This Mac**. Unzip the download and move **ASCER Karaoke** to **Applications**. End any active show and quit an earlier copy before opening this one.
-2. **Windows x64**. Run the Windows Setup executable and open **ASCER Karaoke** from Start. The Windows preview installer is unsigned. The installer checksum is listed with the download. [Latest downloads](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases)
+1. **macOS**. Download the Intel or Apple Silicon build from the links above. If you are unsure, look at **Apple menu → About This Mac**. Unzip the download and move **ASCER Karaoke** to **Applications**. End any active show and quit an earlier copy before opening this one.
+2. **Windows x64**. Run the Windows Setup executable and open **ASCER Karaoke** from Start. The Windows preview installer is unsigned. See the [0.1.5 release](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/tag/v0.1.5) for the installer checksum.
 3. On first launch with internet access, ASCER sets up the request page and shared catalogue access automatically. In **Requests**, look for **Request page ready**. To check access later, use **Settings → Shared karaoke library → Test connection**.
 4. In **Settings → Karaoke folders**, choose the **Output folder** for new karaoke and branded copies of shared masters. Use **Add library folder** for other folders, mounted drives or shares. Select **Scan all folders**. Keep both files of a CDG and MP3 pair together with the same base filename.
 
