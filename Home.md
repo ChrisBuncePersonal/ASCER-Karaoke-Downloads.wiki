@@ -4,13 +4,13 @@ ASCER Karaoke helps you take requests, find a track and hand a playable MP4 to y
 
 ## Download ASCER Karaoke 0.1.5 Preview
 
-- [Windows x64](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.5/ASCER-Karaoke-0.1.5-Windows-x64-Setup.exe)
+- [Windows x64 test installer](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.5-windows-test/ASCER-Karaoke-0.1.5-Windows-x64-Setup.exe)
 - [Mac with Apple Silicon](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.5/ASCER-Karaoke-0.1.5-Apple-Silicon-Mac.zip)
 - [Mac with Intel](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/download/v0.1.5/ASCER-Karaoke-0.1.5-Intel-Mac.zip)
 
-[Release notes and SHA-256 checksums](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/tag/v0.1.5) · [All releases](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases)
+[Windows test notes and checksum](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/tag/v0.1.5-windows-test) · [Mac release notes and checksums](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/tag/v0.1.5) · [All releases](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases)
 
-[Continue to installation and library setup](#install-and-connect-libraries).
+[Add your local karaoke folder](#add-your-local-karaoke-folder) · [Install and connect libraries](#install-and-connect-libraries)
 
 ## Vocal options and creator setup
 
@@ -31,9 +31,14 @@ The screenshots and narrated walkthroughs below show **ASCER Karaoke 0.1.5** on 
 ## Install and connect libraries
 
 1. **macOS**. Download the Intel or Apple Silicon build from the links above. If you are unsure, look at **Apple menu → About This Mac**. Unzip the download and move **ASCER Karaoke** to **Applications**. End any active show and quit an earlier copy before opening this one.
-2. **Windows x64**. Run the Windows Setup executable and open **ASCER Karaoke** from Start. The Windows preview installer is unsigned. See the [0.1.5 release](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/tag/v0.1.5) for the installer checksum.
+2. **Windows x64**. Run the Windows Setup executable and open **ASCER Karaoke** from Start. The Windows preview installer is unsigned. See the [Windows test release](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/releases/tag/v0.1.5-windows-test) for the installer checksum.
 3. On first launch with internet access, ASCER sets up the request page and shared catalogue access automatically. In **Requests**, look for **Request page ready**. To check access later, use **Settings → Shared karaoke library → Test connection**.
-4. In **Settings → Karaoke folders**, choose the **Output folder** for new karaoke and branded copies of shared masters. Use **Add library folder** for other folders, mounted drives or shares. Select **Scan all folders**. Keep both files of a CDG and MP3 pair together with the same base filename.
+### Add your local karaoke folder
+
+1. Connect the external drive or mount the network share if that's where your existing karaoke is stored.
+2. Open **Settings → Karaoke folders → Add library folder** and choose the folder containing your karaoke. **Output folder** is where ASCER saves newly created karaoke and prepared copies.
+3. Select **Scan all folders**. For MP3+G, keep the MP3 and CDG in the same folder with identical names before the extension.
+4. Select a singer in **Requests** and look under **Available versions**. Drag a ready MP4 into your player, or use **Prepare MP4** to make a single video from a local ZIP or MP3+G pair.
 
 ![Karaoke folders and DJ library settings with the output and scan controls](https://raw.githubusercontent.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/main/guide/images/v0.1.5/quick-start-library-settings.webp)
 
