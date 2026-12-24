@@ -87,6 +87,8 @@ Return to **Settings**, choose **Rekordbox**, then **Use detected location → C
 
 ![Request screen with DJ settings beside the example QR poster](https://raw.githubusercontent.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/main/guide/images/v0.1.5/quick-start-request-screen.webp)
 
+Using VirtualDJ 8? [Show the QR poster between singers](https://github.com/ChrisBuncePersonal/ASCER-Karaoke-Downloads/wiki/VirtualDJ-8-QR-poster).
+
 ### Try a request
 
 Scan your QR code on a phone. Enter **Your name**, **Song title** and **Artist**, then submit. The mobile number is optional. The confirmation says **You’re in the queue**. Use **Add singer** in ASCER to enter a request in person.
